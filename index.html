@@ -136,7 +136,7 @@ footer{background:var(--espresso);color:var(--tan);text-align:center;padding:32p
 <section id="experience" class="alt"><div class="wrap">
 <h2>Experience</h2><p class="sub">Where I've put these skills to work.</p>
 <ul class="timeline">
-<li><div><b>Brackeys Game Jam 2026.2</b><br><span>Contributed to a small team's game entry</span></div><span class="when">2026</span></li>
+<li><div><b><a href="https://itch.io/jam/brackeys-16">Brackeys Game Jam 2026.2</a></b><br><span>Contributed to a small team's game entry</span></div><span class="when">2026</span></li>
 <li><div><b>Full Stack Developer Intern, Viziofly</b><br><span>Gameplay, debugging, optimisation and refactoring (project details under NDA)</span></div><span class="when">6 months</span></li>
 <li><div><b>Student Helper, NYP Open House</b><br><span>Explained my course and my own experience to prospective students</span></div><span class="when">Nanyang Polytechnic</span></li>
 </ul></div></section>
@@ -164,29 +164,29 @@ var projects=[
   summary:"Get in, grab what you can, and get out before the facility locks down.",
   problem:"A fast-movement, solo extraction shooter. You play a Salvagers' Association contractor raiding abandoned facilities: gear up at camp, drop in using the rig's route planner, loot and sneak, then extract before an unchecked alarm escalates into a 3:00 lockdown. If you die, the loot is gone.",
   why:"LOCKDOWN is my personal project. I'm combining ideas from games I like and trying to make something cool out of them. It's also my first solo project where I really get to do what I want and work on it for a decent while, so it's kind of a test of what I can do with the time I'm given.",
-  work:"I design and program everything myself in Unity 6: movement (sprint, slide-jump, air strafe, wall jump, boost and grapple), combat (guns with aim-down-sights and recoil, melee, grenades and gadgets), six enemy types, and the raid loop of loot, carry weight, room objectives, alarms and extraction, plus the camp hub and shop. The build has 7 playable scenes and 250+ C# scripts.",
+  work:"I design and program everything myself in Unity 6: movement (sprint, slide-jump, air strafe, wall jump, boost and grapple), combat (guns with aim-down-sights and recoil, melee, grenades and gadgets), six enemy types, and the raid loop of loot, carry weight, room objectives, alarms and extraction, plus the camp hub and shop. The build has 7 playable scenes.",
   process:"Each raid generates a new facility from modular rooms, with a two-tier alarm that escalates if left unchecked. Playtesting reshaped the game: jump pads and grapple points became player-driven boost and slide-jump because movement felt too slow, and strict air-strafe inputs became natural look-and-move strafing. Enemies are balanced on a fixed stat budget so each one asks for a different counter. I gather feedback from friends and lecturers and make small fixes every week.",
   result:"Playable end to end: hub, raid, alarm and extraction all connect. Development is ongoing, with polish, playtests and rework planned from feedback.",
-  links:[]},
- {name:"DURT",tag:"Singleplayer survival roguelike",role:"Gameplay programmer and level designer",team:"Team of 4 (Year 2 project)",tools:"Unity, C#",year:"Year 2 project",
+  links:[{label:"Download the build on itch.io",url:"https://shebederpy.itch.io/lockdown"}]},
+ {name:"DURT",tag:"Singleplayer survival roguelike",role:"Gameplay programmer and level designer",team:"Team of 4 (Year 2 project)",tools:"Unity, C#",year:"2026",
   video:"assets/durt.mp4",poster:"assets/durt-poster.jpg",youtube:"",
   images:["assets/durt-1.jpg","assets/durt-2.jpg","assets/durt-3.jpg","assets/durt-4.jpg"],
   alts:["DURT: a herd of low-poly cows in a forest","DURT: cows grazing between low-poly trees with enemy health bars","DURT: a penguin character close-up with health, hunger and hotbar UI","DURT: forest scene with an on-screen tip about gaining more loot from kills"],
   summary:"A singleplayer, procedurally generated action-adventure survival roguelike.",
   problem:"A singleplayer, procedurally generated action-adventure survival roguelike made by a team of four for our Year 2 project. You explore a generated world while managing health and hunger and fighting for loot.",
-  work:"I was one of the gameplay programmers and level designers, working alongside my teammates.",process:"",result:"",
+  work:"I was one of the gameplay programmers and level designers, working alongside my teammates.",process:"The idea was to make something like Muck: a simple game that would be fun, because the whole project only ran for two weeks, with about 7 actual days of work once presentations were taken out. We planned properly and split the tasks so everyone knew what they were responsible for, then combined everything at the end so nobody's tasks overlapped.",result:"A playable singleplayer roguelike with a generated world, health and hunger, enemies and loot, shown in the trailer above.",
   learned:"DURT was a unique experience. I'd worked with my teammates long before this project, so we knew each other well and they're genuinely good teammates. It showed me that in a team you have to communicate, make sure nothing you do overlaps with someone else's work, and get everyone to agree on things before moving on.",links:[]},
- {name:"Multiplayer: Knockout! & Duo Obby",tag:"Multiplayer games with Unity Netcode",role:"Programmer and designer",team:"Solo project",tools:"Unity, Netcode for GameObjects, C#",year:"",
+ {name:"Multiplayer: Knockout! & Duo Obby",tag:"Multiplayer games with Unity Netcode",role:"Programmer and designer",team:"Solo project",tools:"Unity, Netcode for GameObjects, C#",year:"2026 (Year 2)",
   video:"assets/gamers.mp4",poster:"assets/multi-poster.jpg",youtube:"",
   images:["assets/multi-1.jpg","assets/multi-2.jpg","assets/multi-3.jpg","assets/multi-4.jpg","assets/multi-5.jpg","assets/multi-6.jpg"],
   alts:["Two game windows side by side showing an arena match with an Alive 2/2 counter","The map vote area with Square, Lava and Octa maps","The duo queue parkour course","A duo obby section where both players must step together","A lava obstacle course","Top-down maze arena with two players"],
   summary:"A multiplayer recreation of Roblox's Knockout! concept, plus a two-player obby.",
   problem:"A multiplayer project built with Unity Netcode: a party lobby with join codes, a ready zone and map voting (Square, Lava and Octa), a recreation of the game concept of Knockout!, a penguin game on Roblox, and a simple duo obby where two players have to cooperate to get across.",
-  work:"",
+  work:"I was the only programmer and designer: I built the party lobby with join codes, map voting, the Knockout! arena mode and the duo obby myself.",
   process:"I used Unity Netcode so players can host and join the same session, and tested it by running two game instances side by side, as shown in the demo.",
   result:"A working multiplayer demo with lobby, matchmaking by party code, map voting and two playable modes.",
   links:[]},
- {name:"Shader Showcase",tag:"Unity shaders written in HLSL",role:"Shader programmer (individual assignment)",team:"Individual",tools:"Unity, HLSL (no Shader Graph)",year:"Year 2",
+ {name:"Shader Showcase",tag:"Unity shaders written in HLSL",role:"Shader programmer (individual assignment)",team:"Individual",tools:"Unity, HLSL (no Shader Graph)",year:"2025 (Year 2)",
   video:"assets/shaders.mp4",poster:"assets/shaders-poster.jpg",youtube:"",
   images:["assets/shaders-1.jpg","assets/shaders-2.jpg","assets/shaders-3.jpg","assets/shaders-4.jpg","assets/shaders-5.jpg","assets/shaders-6.jpg"],
   alts:["A stylised house on a floating island with toon shading and grass","Red, green and blue lights mixing on a surface","A floating island viewed from above with cloud and distance fog","Toon-shaded house and well with a grass shader","Close-up of the grass shader and toon-shaded house","Props lit by multiple lights with a mirror and cyan neon"],
