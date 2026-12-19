@@ -172,6 +172,16 @@ var projects=[
   problem:"A singleplayer, procedurally generated action-adventure survival roguelike made by a team of four for our Year 2 project. You explore a generated world while managing health and hunger and fighting for loot.",
   work:"I was one of the gameplay programmers and level designers, working alongside my teammates.",process:"",result:"",
   learned:"Working in a team of four on a procedurally generated game showed me how gameplay code and level design have to fit together, and how much playtesting generated content needs before it works. It also taught me to communicate clearly with teammates so our features worked together.",links:[]},
+ {name:"Multiplayer: Knockout! & Duo Obby",tag:"Multiplayer games with Unity Netcode",role:"Programmer",team:"",tools:"Unity, Netcode for GameObjects, C#",year:"",
+  video:"assets/gamers.mp4",poster:"assets/multi-poster.jpg",youtube:"",
+  images:["assets/multi-1.jpg","assets/multi-2.jpg","assets/multi-3.jpg","assets/multi-4.jpg","assets/multi-5.jpg","assets/multi-6.jpg"],
+  alts:["Two game windows side by side showing an arena match with an Alive 2/2 counter","The map vote area with Square, Lava and Octa maps","The duo queue parkour course","A duo obby section where both players must step together","A lava obstacle course","Top-down maze arena with two players"],
+  summary:"A multiplayer recreation of Roblox's Knockout! concept, plus a two-player obby.",
+  problem:"A multiplayer project built with Unity Netcode: a party lobby with join codes, a ready zone and map voting (Square, Lava and Octa), a recreation of the game concept of Knockout!, a penguin game on Roblox, and a simple duo obby where two players have to cooperate to get across.",
+  work:"",
+  process:"I used Unity Netcode so players can host and join the same session, and tested it by running two game instances side by side, as shown in the demo.",
+  result:"A working multiplayer demo with lobby, matchmaking by party code, map voting and two playable modes.",
+  links:[]},
  {name:"Shader Showcase",tag:"Unity shaders written in HLSL",role:"Shader programmer (individual assignment)",team:"Individual",tools:"Unity, HLSL (no Shader Graph)",year:"Year 2",
   video:"assets/shaders.mp4",poster:"assets/shaders-poster.jpg",youtube:"",
   images:["assets/shaders-1.jpg","assets/shaders-2.jpg","assets/shaders-3.jpg","assets/shaders-4.jpg","assets/shaders-5.jpg","assets/shaders-6.jpg"],
@@ -196,7 +206,7 @@ projects.forEach(function(p,i){
  var lk=p.links.map(function(l){return'<a class="btn ghost" href="'+esc(l.url)+'">'+esc(l.label)+'</a>'}).join("");
  function blk(t,v){return v?'<div><h4>'+t+'</h4><p>'+esc(v)+'</p></div>':''}
  det+='<section class="project" id="'+id+'" style="padding-left:0;padding-right:0"><div class="wrap"><div class="tag">'+esc(p.tag)+'</div><h3>'+esc(p.name)+'</h3>'
-  +'<div class="meta"><span><b>Role:</b> '+esc(p.role)+'</span><span><b>Team:</b> '+esc(p.team)+'</span><span><b>Tools:</b> '+esc(p.tools)+'</span><span><b>When:</b> '+esc(p.year)+'</span></div>'
+  +'<div class="meta">'+[['Role',p.role],['Team',p.team],['Tools',p.tools],['When',p.year]].filter(function(m){return m[1]}).map(function(m){return'<span><b>'+m[0]+':</b> '+esc(m[1])+'</span>'}).join('')+'</div>'
   +'<div class="media">'+vid+shots+'</div>'
   +'<div class="story">'+blk("The project",p.problem)+blk("My role &amp; work",p.work)+blk("Process",p.process)+blk("Results",p.result)+blk("What I learned",p.learned)+'</div>'
   +(lk?'<div class="links">'+lk+'</div>':"")+'</div></section>';
