@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shane Loo (Shebe) | Gameplay Programmer</title>
+<meta name="description" content="Portfolio of Shane Loo (Shebe), a gameplay programmer working in Unity (C#).">
+<style>
+:root{--cream:#f4ecdc;--cream2:#ebdfc6;--card:#fbf6ea;--ink:#3b2a1e;--muted:#6b5646;--brown:#5a3a24;--terra:#a4552a;--tan:#d9c7a3;--espresso:#2b1d14}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:"Segoe UI",Arial,Helvetica,sans-serif;line-height:1.65}
+h1,h2,h3,.serif{font-family:Georgia,"Times New Roman",serif}
+a{color:var(--terra)}
+a:focus-visible,button:focus-visible,video:focus-visible{outline:3px solid var(--terra);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:5;background:rgba(244,236,220,.94);backdrop-filter:blur(6px);border-bottom:2px solid var(--tan)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+nav .logo{font-family:Georgia,serif;font-weight:700;font-size:1.25rem;color:var(--brown);text-decoration:none}
+nav ul{display:flex;gap:24px;list-style:none;margin:0;padding:0}
+nav ul a{color:var(--muted);text-decoration:none;font-weight:600;font-size:.95rem}
+nav ul a:hover{color:var(--terra)}
+.hero{padding:76px 0 64px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;right:-120px;top:-140px;width:520px;height:520px;border-radius:50%;background:var(--cream2);z-index:0}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr 1fr;gap:44px;align-items:center}
+.eyebrow{color:var(--terra);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:.8rem}
+h1{font-size:clamp(3rem,8vw,5.4rem);line-height:1;margin:8px 0 6px;color:var(--brown);letter-spacing:-1px}
+.realname{font-family:Georgia,serif;font-size:1.2rem;letter-spacing:4px;text-transform:uppercase;color:var(--terra);font-weight:700;margin:0 0 18px}
+.lead{font-size:1.1rem;color:var(--muted);max-width:520px;margin:0 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:11px 24px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--brown);transition:transform .15s}
+.btn.primary{background:var(--brown);color:var(--cream)}
+.btn.ghost{color:var(--brown);background:transparent}
+.btn:hover{transform:translateY(-2px)}
+.feature{display:block;text-decoration:none;color:inherit;background:var(--card);border:2px solid var(--brown);border-radius:20px;overflow:hidden;box-shadow:8px 8px 0 var(--brown);transform:rotate(1.5deg);transition:transform .2s}
+.feature:hover{transform:rotate(0) translateY(-4px)}
+.feature img{display:block;width:100%;aspect-ratio:2/1;object-fit:cover}
+.feature .cap{padding:14px 18px}
+.feature .cap b{font-family:Georgia,serif;font-size:1.2rem}
+.pill{display:inline-block;background:var(--terra);color:#fff;border-radius:999px;font-size:.72rem;font-weight:700;letter-spacing:1px;padding:2px 12px;text-transform:uppercase;margin-bottom:6px}
+section{padding:68px 0}
+section.alt{background:var(--cream2)}
+h2{font-size:2.1rem;margin:0 0 6px;color:var(--brown)}
+h2::after{content:"";display:block;width:56px;height:4px;background:var(--terra);margin-top:10px;border-radius:2px}
+.sub{color:var(--muted);margin:14px 0 30px}
+.about{display:grid;grid-template-columns:320px 1fr;gap:48px;align-items:center}
+.polaroid{background:#fff;padding:14px 14px 46px;border-radius:6px;box-shadow:0 10px 24px rgba(59,42,30,.25);transform:rotate(-3deg);position:relative;max-width:320px}
+.polaroid::before{content:"";position:absolute;top:-14px;left:50%;width:100px;height:28px;margin-left:-50px;background:rgba(217,199,163,.85);transform:rotate(3deg)}
+.polaroid img{width:100%;display:block;border-radius:2px}
+.polaroid figcaption{position:absolute;bottom:12px;left:0;right:0;text-align:center;font-family:Georgia,serif;font-style:italic;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
+.chips li{background:var(--card);border:2px solid var(--tan);padding:5px 15px;border-radius:999px;font-size:.9rem;font-weight:600;color:var(--brown)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin-top:22px}
+.facts div{background:var(--card);border:2px solid var(--tan);border-radius:14px;padding:12px 16px}
+.facts small{display:block;color:var(--terra);font-weight:700;letter-spacing:1px;text-transform:uppercase;font-size:.7rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:26px}
+.card{background:var(--card);border:2px solid var(--brown);border-radius:18px;overflow:hidden;text-decoration:none;color:inherit;display:block;box-shadow:6px 6px 0 var(--brown);transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translate(-3px,-3px);box-shadow:9px 9px 0 var(--brown)}
+.thumb{aspect-ratio:16/9;background:repeating-linear-gradient(45deg,var(--cream2),var(--cream2) 14px,var(--tan) 14px,var(--tan) 28px);display:flex;align-items:center;justify-content:center;color:var(--brown);font-weight:700}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.card .body{padding:16px 20px 22px}
+.card h3{margin:2px 0 4px;font-size:1.4rem;color:var(--brown)}
+.tag{font-size:.75rem;color:var(--terra);text-transform:uppercase;letter-spacing:1.2px;font-weight:700}
+.card p{margin:8px 0 0;color:var(--muted);font-size:.95rem}
+.project{padding:64px 0;border-top:2px dashed var(--tan)}
+.project h3{font-size:2rem;margin:2px 0 0;color:var(--brown)}
+.meta{display:flex;flex-wrap:wrap;gap:8px 24px;color:var(--muted);margin:8px 0 26px;font-size:.95rem}
+.meta b{color:var(--brown)}
+.media{display:grid;gap:16px;margin-bottom:30px}
+.video{position:relative;aspect-ratio:16/9;background:var(--espresso);border-radius:16px;overflow:hidden;border:2px solid var(--brown)}
+.video iframe,.video video{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000}
+.empty{display:flex;align-items:center;justify-content:center;color:var(--tan);height:100%}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.shots img,.shots .ph{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;border:2px solid var(--brown);display:block}
+.shots .ph{display:flex;align-items:center;justify-content:center;background:repeating-linear-gradient(45deg,var(--cream2),var(--cream2) 12px,var(--tan) 12px,var(--tan) 24px);color:var(--brown);font-weight:700;font-size:.9rem;text-align:center;padding:10px}
+.story{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.story div{background:var(--card);border:2px solid var(--tan);border-radius:14px;padding:16px 18px}
+.story h4{margin:0 0 6px;color:var(--terra);font-size:.82rem;letter-spacing:1.2px;text-transform:uppercase}
+.story p{margin:0;color:var(--muted)}
+.ytlink{margin:-6px 0 0;font-size:.9rem}
+.links{margin-top:22px;display:flex;gap:12px;flex-wrap:wrap}
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.timeline li{background:var(--card);border:2px solid var(--tan);border-radius:16px;padding:16px 22px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+.timeline span{color:var(--muted)}
+.timeline .when{background:var(--cream2);border-radius:999px;padding:2px 14px;font-weight:600;color:var(--brown);font-size:.85rem}
+.contact{text-align:center}
+.contact h2::after{margin-left:auto;margin-right:auto}
+.contact .btns{justify-content:center}
+footer{background:var(--espresso);color:var(--tan);text-align:center;padding:32px 0;font-size:.9rem}
+@media(max-width:820px){.story{grid-template-columns:1fr}.shots{grid-template-columns:repeat(2,1fr)!important}.hero .wrap,.about{grid-template-columns:1fr}.polaroid{margin:0 auto}nav ul{gap:14px}.feature{transform:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head>
+<body>
+
+<nav><div class="wrap"><a class="logo" href="#top">Shebe</a>
+<ul><li><a href="#about">About</a></li><li><a href="#projects">Projects</a></li><li><a href="#experience">Experience</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+<div>
+<div class="eyebrow">Gameplay Programmer &middot; Unity (C#)</div>
+<h1>Shebe</h1>
+<p class="realname">Shane Loo</p>
+<p class="lead">Hello, I'm Shane, or Shebe online. I'm a Game Development &amp; Technology student at Nanyang Polytechnic (graduating April 2027) who builds gameplay in Unity. Take a look at what I've made and how each project came together.</p>
+<div class="btns">
+<a class="btn primary" href="#projects">See my projects</a>
+<a class="btn ghost" href="resume.pdf">Resume</a>
+<a class="btn ghost" href="https://github.com/Shebederpy">GitHub</a>
+<a class="btn ghost" href="https://www.linkedin.com/in/shane-loo-1b7b90334/">LinkedIn</a>
+</div></div>
+<a class="feature" href="#project-1" aria-label="Currently building: Lockdown">
+<img src="assets/lockdown-title.jpg" alt="Title screen of Lockdown showing a salvager's RV on a night road">
+<div class="cap"><span class="pill">Currently building</span><br><b>LOCKDOWN</b><br><small>Solo sci-fi extraction FPS &middot; Year 3 project</small></div></a>
+</div></header>
+
+<section id="about" class="alt"><div class="wrap">
+<h2>About me</h2><p class="sub">Shane Loo, also known as Shebe.</p>
+<div class="about">
+<figure class="polaroid" style="margin:0"><img src="assets/me.jpg" alt="Photo of Shane wearing round glasses and a maroon T-shirt"><figcaption>Shane (Shebe)</figcaption></figure>
+<div>
+<p>I'm a Game Development &amp; Technology student at Nanyang Polytechnic who likes turning game ideas into systems that play well. I mainly work in Unity with C#, and I enjoy the loop of building a mechanic, playtesting it and fixing whatever breaks.</p>
+<p>I've built a team game in Year 2, I'm making a solo extraction shooter in Year 3, and I finished a six-month full-stack internship, so I'm just as comfortable debugging, optimising and cleaning up code as I am designing it.</p>
+<ul class="chips" aria-label="Skills"><li>Unity</li><li>C#</li><li>Gameplay Programming</li><li>Design</li><li>Playtesting</li><li>Debugging</li><li>GitHub</li><li>C++</li><li>Java</li></ul>
+<div class="facts">
+<div><small>Focus</small>Gameplay programming</div>
+<div><small>Engine</small>Unity (C#)</div>
+<div><small>Studying</small>Diploma in Game Dev &amp; Tech</div>
+<div><small>Languages</small>English, Mandarin (basic)</div>
+</div></div></div></div></section>
+
+<section id="projects"><div class="wrap">
+<h2>Projects</h2><p class="sub">Pick a game to see the video, my role, the process and the result.</p>
+<div class="grid" id="cards"></div>
+</div></section>
+<div id="details"></div>
+
+<section id="experience" class="alt"><div class="wrap">
+<h2>Experience</h2><p class="sub">Where I've put these skills to work.</p>
+<ul class="timeline">
+<li><div><b>Brackeys Game Jam 2026.2</b><br><span>Contributed to a small team's game entry</span></div><span class="when">2026</span></li>
+<li><div><b>Full Stack Developer Intern, Viziofly</b><br><span>Gameplay, debugging, optimisation and refactoring (project details under NDA)</span></div><span class="when">6 months</span></li>
+<li><div><b>Student Helper, NYP Open House</b><br><span>Explained my course and my own experience to prospective students</span></div><span class="when">Nanyang Polytechnic</span></li>
+</ul></div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+<h2>Let's talk</h2><p class="sub">I'm looking for a junior Unity or gameplay programming role.</p>
+<div class="btns">
+<a class="btn primary" href="mailto:Shebederpy@gmail.com">Shebederpy@gmail.com</a>
+<a class="btn ghost" href="tel:+6597576873">+65 9757 6873</a>
+<a class="btn ghost" href="https://github.com/Shebederpy">GitHub</a>
+<a class="btn ghost" href="https://www.linkedin.com/in/shane-loo-1b7b90334/">LinkedIn</a>
+</div></div></section>
+
+<footer>&copy; 2026 Shane Loo</footer>
+
+<script>
+// One object per project. Empty fields show "Coming soon".
+// video = local mp4 path, or youtube = video ID. images = file paths. Empty image slots show a placeholder.
+var projects=[
+ {name:"LOCKDOWN",tag:"Solo sci-fi extraction FPS",role:"Solo developer: gameplay programming and design",team:"Individual project",tools:"Unity 6, C#",year:"Year 3 (in progress)",
+  video:"",poster:"",youtube:"F6MMySyDHuo",
+  images:["assets/lockdown-title.jpg","assets/lockdown-camp.jpg","assets/lockdown-planner.jpg","assets/lockdown-shop.jpg","assets/lockdown-breach.jpg","assets/lockdown-extract.jpg"],
+  alts:["Lockdown title screen with a salvager's RV on a night road","Outskirts Camp, the hub area, at night","The rig's route planner screen for choosing a facility","The shop's supply counter with items on a pegboard","A containment breach alarm in a facility room","Extracting by boarding the rig at the end of a raid"],
+  summary:"Get in, grab what you can, and get out before the facility locks down.",
+  problem:"A fast-movement, solo extraction shooter. You play a Salvagers' Association contractor raiding abandoned facilities: gear up at camp, drop in using the rig's route planner, loot and sneak, then extract before an unchecked alarm escalates into a 3:00 lockdown. If you die, the loot is gone.",
+  work:"I design and program everything myself in Unity 6: movement (sprint, slide-jump, air strafe, wall jump, boost and grapple), combat (guns with aim-down-sights and recoil, melee, grenades and gadgets), six enemy types, and the raid loop of loot, carry weight, room objectives, alarms and extraction, plus the camp hub and shop. The build has 7 playable scenes and 250+ C# scripts.",
+  process:"Each raid generates a new facility from modular rooms, with a two-tier alarm that escalates if left unchecked. Playtesting reshaped the game: jump pads and grapple points became player-driven boost and slide-jump because movement felt too slow, and strict air-strafe inputs became natural look-and-move strafing. Enemies are balanced on a fixed stat budget so each one asks for a different counter. I gather feedback from friends and lecturers and make small fixes every week.",
+  result:"Playable end to end: hub, raid, alarm and extraction all connect. Development is ongoing, with polish, playtests and rework planned from feedback.",
+  links:[]},
+ {name:"DURT",tag:"Singleplayer survival roguelike",role:"Gameplay programmer and level designer",team:"Team of 4 (Year 2 project)",tools:"Unity, C#",year:"Year 2 project",
+  video:"assets/durt.mp4",poster:"assets/durt-poster.jpg",youtube:"",
+  images:["assets/durt-1.jpg","assets/durt-2.jpg","assets/durt-3.jpg","assets/durt-4.jpg"],
+  alts:["DURT: a herd of low-poly cows in a forest","DURT: cows grazing between low-poly trees with enemy health bars","DURT: a penguin character close-up with health, hunger and hotbar UI","DURT: forest scene with an on-screen tip about gaining more loot from kills"],
+  summary:"A singleplayer, procedurally generated action-adventure survival roguelike.",
+  problem:"A singleplayer, procedurally generated action-adventure survival roguelike made by a team of four for our Year 2 project. You explore a generated world while managing health and hunger and fighting for loot.",
+  work:"I was one of the gameplay programmers and level designers, working alongside my teammates.",process:"",result:"",
+  learned:"Working in a team of four on a procedurally generated game showed me how gameplay code and level design have to fit together, and how much playtesting generated content needs before it works. It also taught me to communicate clearly with teammates so our features worked together.",links:[]},
+ {name:"Shader Showcase",tag:"Unity shaders written in HLSL",role:"Shader programmer (individual assignment)",team:"Individual",tools:"Unity, HLSL (no Shader Graph)",year:"Year 2",
+  video:"assets/shaders.mp4",poster:"assets/shaders-poster.jpg",youtube:"",
+  images:["assets/shaders-1.jpg","assets/shaders-2.jpg","assets/shaders-3.jpg","assets/shaders-4.jpg","assets/shaders-5.jpg","assets/shaders-6.jpg"],
+  alts:["A stylised house on a floating island with toon shading and grass","Red, green and blue lights mixing on a surface","A floating island viewed from above with cloud and distance fog","Toon-shaded house and well with a grass shader","Close-up of the grass shader and toon-shaded house","Props lit by multiple lights with a mirror and cyan neon"],
+  summary:"A showcase of Unity shader effects I wrote by hand in HLSL.",
+  problem:"My Year 2 shaders assignment: a scene that shows off a set of shader effects I created myself, without using Shader Graph. Effects shown: water, toon water, water ripple, a Julia set fractal, grass, toon shading with a separate outline shader, a mirror, clouds and distance fog, plus multiple lights and multiple shadows.",
+  work:"I wrote every shader in HLSL, covering the vertex and fragment logic, lighting and shadow handling for each effect.",
+  process:"Working directly in HLSL instead of Shader Graph meant I had to understand how each effect is actually calculated, from wave motion and toon lighting ramps to fractal iteration.",
+  result:"A single scene that demonstrates each effect together, recorded as the showcase video above.",
+  links:[]}
+];
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+var cards="",det="";
+projects.forEach(function(p,i){
+ var id="project-"+(i+1),cover=p.poster||p.images[0];
+ var thumb=cover?'<img src="'+esc(cover)+'" alt="'+esc(p.name)+' gameplay screenshot" loading="lazy">':"Screenshots coming soon";
+ cards+='<a class="card" href="#'+id+'"><div class="thumb">'+thumb+'</div><div class="body"><div class="tag">'+esc(p.tag)+'</div><h3>'+esc(p.name)+'</h3><p>'+esc(p.summary)+'</p></div></a>';
+ var vid=p.video?'<div class="video"><video controls preload="metadata" poster="'+esc(p.poster)+'"><source src="'+esc(p.video)+'" type="video/mp4">Your browser cannot play this video.</video></div>'
+  :p.youtube?'<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/'+esc(p.youtube)+'" title="'+esc(p.name)+' gameplay video" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div><p class="ytlink"><a href="https://youtu.be/'+esc(p.youtube)+'">Watch on YouTube</a></p>'
+  :'<div class="video"><div class="empty">Gameplay video coming soon</div></div>';
+ var shots=p.images.length?'<div class="shots" style="grid-template-columns:repeat('+(p.images.length%3==0?3:4)+',1fr)">'+p.images.map(function(s,k){return s?'<img src="'+esc(s)+'" alt="'+esc((p.alts&&p.alts[k])||p.name+' screenshot '+(k+1))+'" loading="lazy">':'<div class="ph">Screenshot coming soon</div>'}).join("")+'</div>':"";
+ var lk=p.links.map(function(l){return'<a class="btn ghost" href="'+esc(l.url)+'">'+esc(l.label)+'</a>'}).join("");
+ function blk(t,v){return v?'<div><h4>'+t+'</h4><p>'+esc(v)+'</p></div>':''}
+ det+='<section class="project" id="'+id+'" style="padding-left:0;padding-right:0"><div class="wrap"><div class="tag">'+esc(p.tag)+'</div><h3>'+esc(p.name)+'</h3>'
+  +'<div class="meta"><span><b>Role:</b> '+esc(p.role)+'</span><span><b>Team:</b> '+esc(p.team)+'</span><span><b>Tools:</b> '+esc(p.tools)+'</span><span><b>When:</b> '+esc(p.year)+'</span></div>'
+  +'<div class="media">'+vid+shots+'</div>'
+  +'<div class="story">'+blk("The project",p.problem)+blk("My role &amp; work",p.work)+blk("Process",p.process)+blk("Results",p.result)+blk("What I learned",p.learned)+'</div>'
+  +(lk?'<div class="links">'+lk+'</div>':"")+'</div></section>';
+});
+document.getElementById("cards").innerHTML=cards;
+document.getElementById("details").innerHTML=det;
+</script>
+</body></html>
